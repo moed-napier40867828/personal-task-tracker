@@ -1,0 +1,11 @@
+{
+  "name": "personal-task-tracker",
+  "version": "1.0.0",
+  "description": "A simple task manager for Software Engineering Methods Lab 2",
+  "main": "src/task-manager.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["git", "github", "task-tracker", "lab"],
+  "license": "ISC"
+}
