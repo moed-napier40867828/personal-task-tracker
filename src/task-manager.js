@@ -34,13 +34,13 @@ completeTask(id) {
   return true;
 }
 
-  deleteTask(id) {
-    const index = this.tasks.findIndex(task => task.id === Number(id));
-    if (index === -1) return false;
+deleteTask(id) {
+  const index = this.tasks.findIndex(task => task.id === Number(id));
+  if (index === -1) return false;
 
-    this.tasks.splice(index, 1);
-    return true;
-  }
+  const deletedTask = this.tasks.splice(index, 1)[0];
+  return deletedTask;
+}
 
   getTasks() {
     return this.tasks.map(task => ({ ...task }));
