@@ -25,13 +25,14 @@ const task = {
     return task;
   }
 
-  completeTask(id) {
-    const task = this.findTask(id);
-    if (!task) return false;
+completeTask(id) {
+  const task = this.findTask(id);
+  if (!task) return false;
 
-    task.completed = true;
-    return true;
-  }
+  task.completed = true;
+  task.completedAt = new Date().toISOString();
+  return true;
+}
 
   deleteTask(id) {
     const index = this.tasks.findIndex(task => task.id === Number(id));
