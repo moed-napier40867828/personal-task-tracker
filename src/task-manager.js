@@ -14,11 +14,12 @@ class TaskManager {
       throw new Error("Task title cannot be empty.");
     }
 
-    const task = {
-      id: this.nextId++,
-      title: title.trim(),
-      completed: false
-    };
+const task = {
+  id: this.nextId++,
+  title: title.trim(),
+  createdAt: new Date().toISOString(),
+  completed: false
+};
 
     this.tasks.push(task);
     return task;
